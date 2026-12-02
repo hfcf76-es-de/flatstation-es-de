@@ -1,0 +1,28 @@
+<theme>
+
+    <variables>
+        <rootpath>./</rootpath>
+    </variables>
+
+    <include>${rootpath}/navigationsounds.xml</include>
+
+    <include>${rootpath}/_inc/systems/metadata-global/_default.xml</include>
+    <include>${rootpath}/_inc/systems/metadata-global/${system.theme}.xml</include>
+  
+    <include>${rootpath}/colors.xml</include>
+
+     <view name="system">
+           <gameselector name="video-selector">
+                <selection>random</selection>
+           </gameselector>
+     </view>
+
+    <variant name="default">
+        <include>${rootpath}/19.5-9.xml</include>
+        <include>${rootpath}/16-9.xml</include>
+        <include>${rootpath}/16-10.xml</include>
+        <include>${rootpath}/4-3.xml</include>
+    </variant>
+
+</theme>
+

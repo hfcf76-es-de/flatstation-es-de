@@ -1,0 +1,40 @@
+<theme>
+
+    <colorScheme name="blue">
+        <variables>
+            <themeColor>004D73</themeColor>
+        </variables>
+   </colorScheme>
+
+   <colorScheme name="red">
+        <variables>
+            <themeColor>A61A00</themeColor>
+        </variables>
+   </colorScheme>
+
+   <colorScheme name="green">
+        <variables>
+            <themeColor>00734D</themeColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="orange">
+        <variables>
+            <themeColor>E68001</themeColor>
+        </variables>
+   </colorScheme>
+
+   <colorScheme name="purple">
+        <variables>
+            <themeColor>9900CC</themeColor>
+        </variables>
+   </colorScheme>
+
+   <colorScheme name="grey">
+        <variables>
+            <themeColor>666666</themeColor>
+        </variables>
+   </colorScheme>
+
+</theme>
+

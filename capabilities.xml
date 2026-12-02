@@ -1,0 +1,58 @@
+<themeCapabilities>
+
+    <themeName>Flat Station</themeName>
+
+    <aspectRatio>19.5:9</aspectRatio>
+    <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>16:10</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    
+    <transitions name="fadeAndSlide">
+        <label>Default</label>
+        <selectable>false</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>instant</systemToGamelist>
+        <gamelistToGamelist>slide</gamelistToGamelist>
+        <gamelistToSystem>instant</gamelistToSystem>
+        <startupToSystem>fade</startupToSystem>
+        <startupToGamelist>fade</startupToGamelist>
+    </transitions>
+
+    <suppressTransitionProfiles>
+        <entry>builtin-instant</entry>
+        <entry>builtin-slide</entry>
+        <entry>builtin-fade</entry>
+    </suppressTransitionProfiles>
+
+    <variant name="default">
+        <label>Default</label>
+        <selectable>false</selectable>
+        <transitions>fadeAndSlide</transitions>
+    </variant>
+
+   <colorScheme name="blue">
+      <label>Blue</label>
+   </colorScheme>
+
+   <colorScheme name="red">
+      <label>Red</label>
+   </colorScheme>
+
+   <colorScheme name="green">
+      <label>Green</label>
+   </colorScheme>
+
+   <colorScheme name="orange">
+      <label>Orange</label>
+   </colorScheme>
+
+   <colorScheme name="purple">
+      <label>Purple</label>
+   </colorScheme>
+
+  <colorScheme name="grey">
+      <label>Grey</label>
+   </colorScheme>
+
+</themeCapabilities>
+

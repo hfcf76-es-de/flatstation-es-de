@@ -1,0 +1,419 @@
+<theme> 
+
+       <aspectRatio name="4:3">
+
+        <view name="system">
+            
+             <video name="background">
+                <pos>1 0.5</pos>
+                <origin>1 0.5</origin>
+                <cropSize>0.75 1</cropSize>
+                <imageType>screenshot,titlescreen</imageType>
+                <saturation>0</saturation>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <scrollFadeIn>true</scrollFadeIn>
+                <delay>0</delay>
+                <zIndex>5</zIndex>
+             </video>
+
+            <image name="overlay">
+                <pos>1 0.5</pos>
+                <origin>1 0.5</origin>
+                <size>0.8 1</size>
+                <path>${rootpath}/_inc/assets/overlay.webp</path>
+                <opacity>0.85</opacity>
+                <interpolation>linear</interpolation>
+                <zIndex>10</zIndex>
+             </image> 
+
+            <image name="characters">
+                <pos>1.025 1</pos>
+                <origin>1 1</origin>
+                <maxSize>1.15 1.15</maxSize>
+                <path>${rootpath}/_inc/systems/characters/${system.theme}.webp</path>
+                <default>${rootpath}/_inc/systems/characters/custom-collections.webp</default>
+                <interpolation>linear</interpolation>
+                <scrollFadeIn>true</scrollFadeIn>
+                <zIndex>15</zIndex>
+             </image> 
+
+            <image name="side-panel">
+                <pos>0 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.25 1</size>
+                <path>${rootpath}/_inc/assets/side_panel.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>20</zIndex>
+             </image>
+
+             <image name="bottom-panel">
+                <pos>1 1</pos>
+                <origin>1 1</origin>
+                <size>0.475 0.1</size>
+                <path>${rootpath}/_inc/assets/bottom_panel.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+             </image> 
+            
+             <image name="panel-indicator">
+                <pos>-0.05 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.35 0.175</size>
+                <path>${rootpath}/_inc/assets/indicator.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>25</zIndex>
+             </image>
+             
+            <carousel name="system-carousel">
+                <pos>0.01 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.275 1</size>
+                <type>vertical</type>
+                <staticImage>${rootpath}/_inc/systems/icons/${system.theme}.webp</staticImage>
+                <defaultImage>${rootpath}/_inc/systems/icons/_default_sys.webp</defaultImage>
+                <imageFit>cover</imageFit>
+                <maxItemCount>5</maxItemCount>
+                <itemSize>0.116 0.152</itemSize>
+                <imageCornerRadius>0.5</imageCornerRadius>
+                <itemScale>1</itemScale>
+                <itemHorizontalAlignment>left</itemHorizontalAlignment>
+                <imageInterpolation>linear</imageInterpolation>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>DDDDDD</textColor>
+                <textSelectedColor>FFFFFF</textSelectedColor>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <fontSize>0.028</fontSize>
+                <letterCase>capitalize</letterCase>
+                <textRelativeScale>1</textRelativeScale>
+                <textHorizontalScrolling>true</textHorizontalScrolling>
+                <lineSpacing>1</lineSpacing>
+                <unfocusedItemOpacity>1</unfocusedItemOpacity>
+                <unfocusedItemDimming>0.85</unfocusedItemDimming>
+                <zIndex>30</zIndex>
+             </carousel>
+
+              <image name="selected-circle">
+                <pos>0.068 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.157 0.157</maxSize>
+                <path>${rootpath}/_inc/assets/selected.webp</path>
+                <color>DDDDDD</color>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image> 
+            
+            <text name="game-count">
+                <pos>0.076 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.2 0</size>
+                <systemdata>gamecountGames</systemdata>
+                <fontSize>0.028</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <letterCase>uppercase</letterCase>
+                <lineSpacing>1</lineSpacing>
+                <horizontalAlignment>right</horizontalAlignment>
+                <color>DDDDDD</color>
+                <zIndex>45</zIndex>
+            </text>
+
+            <text name="system-name">
+                <pos>0.598 0.948</pos>
+                <origin>0 1</origin>
+                <size>0.399 0</size>
+                <text>${systemName}</text>
+                <defaultValue>?</defaultValue>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <color>DDDDDD</color>
+                <zIndex>50</zIndex>
+           </text>
+    
+            <text name="system-year">
+                <pos>0.598 0.988</pos>
+                <origin>0 1</origin>
+                <size>0.1 0</size>
+                <text>${systemReleaseYear}</text>
+                <defaultValue>?</defaultValue>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontSize>0.032</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <color>DDDDDD</color>
+                <zIndex>50</zIndex>
+           </text>
+
+             <text name="system-hardware">
+                <pos>0.684 0.988</pos>
+                <origin>0 1</origin>
+                <size>0.3 0</size>
+                <text>${systemHardwareType}</text>
+                <defaultValue>?</defaultValue>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontSize>0.032</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <color>DDDDDD</color>
+                <zIndex>50</zIndex>
+           </text>
+    
+        </view>
+
+        <view name="gamelist">
+
+            <video name="game-video">
+                <pos>1 0.5</pos>
+                <origin>1 0.5</origin>
+                <size>0.75 1</size>
+                <imageType>screenshot,titlescreen</imageType>
+                <interpolation>linear</interpolation>
+                <pillarboxes>false</pillarboxes>
+                <scanlines>true</scanlines>  
+                <delay>2</delay>
+                <scrollFadeIn>true</scrollFadeIn>
+                <zIndex>5</zIndex>
+            </video>   
+
+            <image name="overlay">
+                <pos>1 0.5</pos>
+                <origin>1 0.5</origin>
+                <size>0.755 1</size>
+                <path>${rootpath}/_inc/assets/overlay.webp</path>
+                <opacity>0.85</opacity>
+                <interpolation>linear</interpolation>
+                <zIndex>15</zIndex>
+             </image> 
+
+            <image name="side-panel">
+                <pos>0 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.25 1</size>
+                <path>${rootpath}/_inc/assets/side_panel.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>20</zIndex>
+             </image>
+
+             <image name="panel-indicator">
+                <pos>-0.05 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.35 0.175</size>
+                <path>${rootpath}/_inc/assets/indicator.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>25</zIndex>
+             </image>
+
+            <image name="bottom-panel">
+                <pos>1 1</pos>
+                <origin>1 1</origin>
+                <size>0.475 0.1</size>
+                <path>${rootpath}/_inc/assets/bottom_panel.webp</path>
+                <color>${themeColor}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+             </image> 
+             
+              <carousel name="game-carousel">
+                 <pos>0.01 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.275 1</size>
+                <type>vertical</type>
+                <imageType>cover,screenshot</imageType>
+                <defaultImage>${rootpath}/_inc/systems/icons/_default_game.webp</defaultImage>
+                <imageFit>cover</imageFit>
+                <maxItemCount>5</maxItemCount>
+                <itemSize>0.116 0.152</itemSize>
+                <imageCornerRadius>0.5</imageCornerRadius>
+                <itemScale>1</itemScale>
+                <itemHorizontalAlignment>left</itemHorizontalAlignment>
+                <imageInterpolation>linear</imageInterpolation>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>DDDDDD</textColor>
+                <textSelectedColor>FFFFFF</textSelectedColor>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <fontSize>0.028</fontSize>
+                <letterCase>capitalize</letterCase>
+                <textRelativeScale>1</textRelativeScale>
+                <textHorizontalScrolling>true</textHorizontalScrolling>
+                <lineSpacing>1</lineSpacing>
+                <unfocusedItemOpacity>1</unfocusedItemOpacity>
+                <unfocusedItemDimming>0.85</unfocusedItemDimming>
+                <zIndex>35</zIndex>
+              </carousel>
+           
+              <image name="selected-circle">
+                <pos>0.068 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.157 0.157</maxSize>
+                <path>${rootpath}/_inc/assets/selected.webp</path>
+                <color>DDDDDD</color>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image> 
+
+             <image name="system-logo">
+                <pos>0.272 0.5</pos>
+                <origin>1 0.5</origin>
+                <maxSize>0.125 0.075</maxSize>
+                <path>${rootpath}/_inc/systems/logos/${system.theme}.svg</path>
+                <default>${rootpath}/_inc/systems/logos/custom-collections.svg</default>
+                <color>DDDDDD</color>
+                <interpolation>linear</interpolation>
+                <zIndex>45</zIndex>
+            </image> 
+
+             <image name="game-logo">
+                <pos>0.975 0.0275</pos>
+                <origin>1 0</origin>
+                <maxSize>0.255 0.175</maxSize>
+                <imageType>marquee</imageType>
+                <default>${rootpath}/_inc/assets/default_logo.webp</default>
+                <interpolation>linear</interpolation>
+                <scrollFadeIn>true</scrollFadeIn>
+                <zIndex>45</zIndex>
+            </image> 
+
+             <text name="game-name">
+                <pos>0.598 0.948</pos>
+                <origin>0 1</origin>
+                <size>0.396 0</size>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <metadata>name</metadata>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <color>DDDDDD</color>
+                <zIndex>45</zIndex>
+            </text>
+            
+            <datetime name="game-releasedate">
+                <pos>0.598 0.988</pos>
+                <origin>0 1</origin>
+                <size>0.15 0</size>
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <defaultValue>?</defaultValue>
+                <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <fontSize>0.032</fontSize>
+                <color>DDDDDD</color>
+                <zIndex>45</zIndex>
+            </datetime>
+
+            <text name="genre">
+                <pos>0.662 0.988</pos>
+                <origin>0 1</origin>
+                <size>0.328 0</size>
+                <metadata>genre</metadata>
+                <defaultValue>Unknown</defaultValue>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <letterCase>capitalize</letterCase>
+                <fontSize>0.032</fontSize>
+                <color>DDDDDD</color>
+                <zIndex>45</zIndex>
+            </text>
+
+             <rating name="rating-stars">
+                <pos>0.876 0.854</pos>
+                <origin>0 0</origin>
+                <size>0 0.04</size>
+                <filledPath>${rootpath}/_inc/images/star-filled.svg</filledPath>
+                <unfilledPath>${rootpath}/_inc/images/star-unfilled.svg</unfilledPath>
+                <color>${themeColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>50</zIndex>
+            </rating> 
+
+             <badges name="badges">
+                <pos>0.861 0.872</pos>
+                <origin>1 0.5</origin>
+                <size>0.35 0.035</size>
+                <horizontalAlignment>right</horizontalAlignment>
+                <direction>row</direction>
+                <lines>1</lines>
+                <itemsPerLine>9</itemsPerLine>
+                <itemMargin>-1 .01</itemMargin>
+                <slots>collection, folder, favorite, completed, kidgame, broken, controller, altemulator, manual</slots>
+                <customBadgeIcon badge="collection">${rootpath}/_inc/images/badge-collection.svg</customBadgeIcon>
+                <customBadgeIcon badge="folder">${rootpath}/_inc/images/badge-folder.svg</customBadgeIcon>
+                <customBadgeIcon badge="favorite">${rootpath}/_inc/images/badge-favorite.svg</customBadgeIcon>
+                <customBadgeIcon badge="completed">${rootpath}/_inc/images/badge-completed.svg</customBadgeIcon>
+                <customBadgeIcon badge="kidgame">${rootpath}/_inc/images/badge-kidgame.svg</customBadgeIcon>
+                <customBadgeIcon badge="broken">${rootpath}/_inc/images/badge-broken.svg</customBadgeIcon>
+                <customBadgeIcon badge="controller">${rootpath}/_inc/images/badge-controller.svg</customBadgeIcon>
+                <customBadgeIcon badge="altemulator">${rootpath}/_inc/images/badge-altemulator.svg</customBadgeIcon>
+                <customBadgeIcon badge="manual">${rootpath}/_inc/images/badge-manual.svg</customBadgeIcon>
+                <badgeIconColor>${themeColor}</badgeIconColor> 
+                <controllerSize>1</controllerSize>
+                <interpolation>linear</interpolation>
+                <zIndex>50</zIndex>
+            </badges>
+
+        </view>
+
+       <view name="system, gamelist">
+
+            <clock name="clock">
+                <origin>1 0</origin>
+                <pos>0.243 0.01</pos>
+                <size>1 0</size>
+                <fontPath>${rootpath}/_inc/fonts/Trebuchet.ttf</fontPath>
+                <fontSize>0.036</fontSize>
+                <horizontalAlignment>right</horizontalAlignment>
+                <color>DDDDDD</color>
+            </clock>
+
+            <systemstatus name="system-status">
+                <origin>1 1</origin>
+                <pos>0.243 0.99</pos>
+                <textRelativeScale>0.8</textRelativeScale>
+                <entrySpacing>0.001</entrySpacing>
+                <fontPath>${rootpath}/_inc/fonts/Trebuchet.ttf</fontPath>
+                <color>DDDDDD</color>
+                <customIcon icon="icon_bluetooth">./_inc/images/icon-bluetooth.svg</customIcon>
+                <customIcon icon="icon_wifi">./_inc/images/icon-wifi.svg</customIcon>
+                <customIcon icon="icon_cellular">./_inc/images/icon-cellular.svg</customIcon>
+                <customIcon icon="icon_battery_charging">./_inc/images/icon-battery-charging.svg</customIcon>
+                <customIcon icon="icon_battery_full">./_inc/images/icon-battery-full.svg</customIcon>
+                <customIcon icon="icon_battery_high">./_inc/images/icon-battery-high.svg</customIcon>
+                <customIcon icon="icon_battery_medium">./_inc/images/icon-battery-medium.svg</customIcon>
+                <customIcon icon="icon_battery_low">./_inc/images/icon-battery-low.svg</customIcon>
+            </systemstatus>
+
+            <helpsystem name="help">
+                <pos>0.5 0.085</pos>
+                <origin>0.5 0.5</origin>
+                <textColor>DDDDDD</textColor>
+                <iconColor>DDDDDD</iconColor>
+                <fontSize>0.042</fontSize>
+                <letterCase>uppercase</letterCase>
+                <fontPath>${rootpath}/_inc/fonts/TrebuchetBold.ttf</fontPath>
+                <iconTextSpacing>0.0032</iconTextSpacing>
+                <backgroundColor>00000099</backgroundColor> 
+                <backgroundHorizontalPadding>0.005 0.005</backgroundHorizontalPadding>
+                <backgroundVerticalPadding>0.005 0.005</backgroundVerticalPadding>
+                <backgroundCornerRadius>0.005</backgroundCornerRadius>
+                <scope>menu</scope>
+            </helpsystem>
+
+        </view>
+
+     </aspectRatio>
+
+</theme>
+
